@@ -1,5 +1,5 @@
 {
-  "generatedAt": "อัปเดตจาก Google Drive ล่าสุด 2026-11-22 03:25",
+  "generatedAt": "อัปเดตจาก Google Drive ล่าสุด 2026-11-29 12:10",
   "docs": {
     "performance": "https://drive.google.com/file/d/1iEupVI_P1EhzQAdZG6oD5heK-8q2duAL/view",
     "status": "https://drive.google.com/file/d/1aVtxhlsnb7aBB3MMZGTZWZHs91mA6Ssc/view"
@@ -49,12 +49,12 @@
         51912390.78,
         7430963.85,
         1088810.0,
-        24220020.89
+        25729922.14
       ],
       "targetYtd": 350000000.0,
-      "actualYtd": 790586438.2,
-      "overYtd": 440586438.20000005,
-      "diffYtd": 2.258818394857143,
+      "actualYtd": 792096339.4,
+      "overYtd": 442096339.4,
+      "diffYtd": 2.2631323982857143,
       "doc": "performance"
     },
     {
@@ -146,12 +146,12 @@
     "received": 37769995.64,
     "remaining": 9499927.61,
     "profitEst": 0.0,
-    "proposalTotal": 790586438.2,
+    "proposalTotal": 792096339.4,
     "wonTotal": 47269923.25,
-    "lostTotal": 743316514.9,
-    "winRateValue": 0.05979096145,
+    "lostTotal": 744826416.2,
+    "winRateValue": 0.05967698738,
     "winRateJob": 0.2580645161,
-    "winRate": 0.05979096145
+    "winRate": 0.05967698738
   },
   "projects": [
     {
@@ -342,7 +342,7 @@
         "source": "MONTHLY PERFORMANCE 2026!D1"
       },
       "Quote_Actual": {
-        "value": 790586438.2,
+        "value": 792096339.4,
         "formula": "='MONTHLY PERFORMANCE 2026'!H2",
         "note": "ใบเสนอราคาจริง YTD",
         "source": "MONTHLY PERFORMANCE 2026!D2"
@@ -374,7 +374,7 @@
         "source": "win rate!Q2"
       },
       "Tender_Total_Value": {
-        "value": 790586438.2,
+        "value": 792096339.4,
         "formula": "='Status & win rate'!O4",
         "note": "มูลค่างานที่เสนอรวม",
         "source": "win rate!O4"
@@ -386,13 +386,13 @@
         "source": "win rate!P4"
       },
       "Tender_Lost_Value": {
-        "value": 743316514.9,
+        "value": 744826416.2,
         "formula": "='Status & win rate'!Q4",
         "note": "มูลค่างานที่ไม่ได้รับเลือก",
         "source": "win rate!SQ4"
       },
       "Win_Rate_Value": {
-        "value": 0.05979096145,
+        "value": 0.05967698738,
         "formula": "='Status & win rate'!R4",
         "note": "อัตรา Win Rate = งานชนะ / งานเสนอรวม",
         "source": "win rate!R4"
